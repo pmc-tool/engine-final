@@ -1,0 +1,75 @@
+/**
+ * LeftRail Styles - Constitutional 60px width
+ */
+
+@import '../../styles/tokens.css';
+
+.leftrail {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: var(--space-2) 0;
+  width: var(--shell-left-rail-width);
+}
+
+.leftrail__tabs {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  width: 100%;
+}
+
+.leftrail__tab {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1);
+  width: 100%;
+  height: 56px;
+  background: none;
+  border: none;
+  border-left: 2px solid transparent;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  color: var(--color-text-secondary);
+  padding: var(--space-2);
+}
+
+.leftrail__tab:hover {
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+}
+
+.leftrail__tab--active {
+  border-left-color: var(--color-accent);
+  background-color: var(--color-background);
+  color: var(--color-accent);
+}
+
+.leftrail__tab:focus-visible {
+  outline: var(--focus-outline-width) solid var(--focus-outline-color);
+  outline-offset: calc(var(--focus-outline-offset) * -1);
+}
+
+.leftrail__icon {
+  font-size: 20px;
+  line-height: 1;
+}
+
+.leftrail__label {
+  font-size: 10px;
+  font-weight: var(--font-weight-medium);
+  line-height: 1;
+  text-align: center;
+}
+
+@media (max-width: 767px) {
+  .leftrail__label {
+    display: none;
+  }
+
+  .leftrail__tab {
+    height: 48px;
+  }
+}
